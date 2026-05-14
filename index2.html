@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TypeScript Student Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        /* Header */
+
+        header {
+            background: linear-gradient(135deg, #7c3aed, #2563eb);
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 42px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        /* Navigation */
+
+        nav {
+            background: #111827;
+            position: sticky;
+            top: 0;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 16px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: #7c3aed;
+            border-radius: 6px;
+        }
+
+        /* Sections */
+
+        section {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        h2 {
+            color: #60a5fa;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #60a5fa;
+            padding-bottom: 10px;
+        }
+
+        /* About */
+
+        .about {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .about img {
+            width: 220px;
+            border-radius: 15px;
+        }
+
+        .about-content p {
+            line-height: 1.8;
+            margin: 10px 0;
+        }
+
+        /* Skills */
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-box {
+            background: #334155;
+            padding: 18px;
+            text-align: center;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .skill-box:hover {
+            background: #7c3aed;
+            transform: scale(1.05);
+        }
+
+        /* Table */
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table th,
+        table td {
+            padding: 15px;
+            text-align: center;
+        }
+
+        table th {
+            background: #7c3aed;
+        }
+
+        table tr:nth-child(even) {
+            background: #334155;
+        }
+
+        table tr:hover {
+            background: #475569;
+        }
+
+        /* Completion */
+
+        .progress-bar {
+            width: 100%;
+            background: #334155;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-top: 20px;
+        }
+
+        .progress {
+            height: 25px;
+            width: 0%;
+            background: linear-gradient(to right, #06b6d4, #3b82f6);
+            text-align: center;
+            line-height: 25px;
+            font-weight: bold;
+        }
+
+        /* Contact */
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input,
+        textarea {
+            padding: 14px;
+            margin: 12px 0;
+            border: none;
+            border-radius: 8px;
+            background: #334155;
+            color: white;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        button {
+            padding: 14px;
+            background: #7c3aed;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #5b21b6;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #111827;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        /* Responsive */
+
+        @media(max-width:768px) {
+
+            .about {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                flex-direction: column;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+      
+
+        <h1>TypeScript Portfolio</h1>
+
+        <p id="welcomeMessage"></p>
+
+    </header>
+
+    <!-- Navigation -->
+
+    <nav>
+
+        <ul>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#skills">Skills</a></li>
+
+            <li><a href="#projects">Projects</a></li>
+
+            <li><a href="#completion">Completion</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- About -->
+    <!-- About -->
+
+    <section id="about">
+
+        <div class="card about">
+
+            <img src="c:\Users\niran\OneDrive\Desktop\Niranjana personal\niranj pic.jpeg">
+
+            <div class="about-content">
+
+                <h2>Student Profile</h2>
+
+                <h3>
+                    Niranjana V
+                </h3>
+
+                <p>
+                    MCA Department Student
+                </p>
+
+                <p>
+                    I am an MCA student interested in
+                    modern web technologies and TypeScript development.
+                </p>
+
+                <p>
+                    This webpage demonstrates TypeScript concepts like
+                    arrays, tuples, object types, union types and functions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+
+    <section id="skills">
+
+        <div class="card">
+
+            <h2>Student Skills</h2>
+
+            <div class="skills-container" id="skillsContainer"></div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+        <div class="card">
+
+            <h2>Projects</h2>
+
+            <table>
+
+                <tr>
+
+                    <th>Project Name</th>
+
+                    <th>Technology</th>
+
+                    <th>Year</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Portfolio UI</td>
+
+                    <td>HTML, CSS, TypeScript</td>
+
+                    <td>2026</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Student Dashboard</td>
+
+                    <td>React & TypeScript</td>
+
+                    <td>2025</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Online Quiz App</td>
+
+                    <td>JavaScript</td>
+
+                    <td>2024</td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- Completion -->
+
+    <section id="completion">
+
+        <div class="card">
+
+            <h2>Profile Completion Percentage</h2>
+
+            <p>
+                Completion calculated using TypeScript Function
+            </p>
+
+            <div class="progress-bar">
+
+                <div class="progress" id="progressBar">
+                    0%
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <div class="card">
+
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+
+                <input type="text" id="name" placeholder="Enter Name">
+
+                <input type="email" id="email" placeholder="Enter Email">
+
+                <textarea rows="5" placeholder="Enter Message"></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 TypeScript Student Portfolio
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript (Compiled from TypeScript) -->
+
+    <script>
+
+        /* ============================================
+           TypeScript Concepts (Compiled to JavaScript)
+        ============================================ */
+
+
+        // Dynamic Welcome Message
+
+        document.getElementById("welcomeMessage").innerHTML =
+            "Welcome to My Modern TypeScript Portfolio";
+
+
+        /* ============================================
+           Data Types
+        ============================================ */
+
+        let studentName = "Arun Kumar";
+
+        let studentAge = 21;
+
+        let isStudent = true;
+
+
+        /* ============================================
+           Object Type
+        ============================================ */
+
+        let student = {
+
+            id: 101,
+
+            name: "Arun Kumar",
+
+            department: "Computer Science",
+
+            college: "ABC Engineering College"
+
+        };
+
+        console.log(student);
+
+
+        /* ============================================
+           Array of Skills
+        ============================================ */
+
+        let skills = [
+
+            "HTML5",
+
+            "CSS3",
+
+            "JavaScript",
+
+            "TypeScript",
+
+            "React JS",
+
+            "Python"
+
+        ];
+
+
+        // Display Skills
+
+        let skillsOutput = "";
+
+        for (let i = 0; i < skills.length; i++) {
+
+            skillsOutput +=
+                `<div class="skill-box">${skills[i]}</div>`;
+
+        }
+
+        document.getElementById("skillsContainer").innerHTML =
+            skillsOutput;
+
+
+        /* ============================================
+           Tuple
+        ============================================ */
+
+        let studentTuple = [
+
+            101,
+
+            "Arun Kumar",
+
+            "TypeScript Developer"
+
+        ];
+
+        console.log(studentTuple);
+
+
+        /* ============================================
+           Union Type
+        ============================================ */
+
+        let profileId;
+
+        profileId = 101;
+
+        profileId = "STU101";
+
+        console.log(profileId);
+
+
+        /* ============================================
+           Function
+        ============================================ */
+
+        function calculateCompletion(completed, total) {
+
+            return (completed / total) * 100;
+
+        }
+
+
+        // Profile Completion Calculation
+
+        let completion = calculateCompletion(8, 10);
+
+        let progressBar =
+            document.getElementById("progressBar");
+
+        progressBar.style.width = completion + "%";
+
+        progressBar.innerHTML =
+            completion + "%";
+
+
+        /* ============================================
+           Form Validation
+        ============================================ */
+
+        document.getElementById("contactForm")
+
+            .addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+                let name =
+                    document.getElementById("name").value;
+
+                let email =
+                    document.getElementById("email").value;
+
+
+                if (name == "") {
+
+                    alert("Please Enter Name");
+
+                    return;
+
+                }
+
+
+                if (!email.includes("@")) {
+
+                    alert("Please Enter Valid Email");
+
+                    return;
+
+                }
+
+
+                alert("Message Sent Successfully!");
+
+            });
+
+    </script>
+
+</body>
+
+</html>
